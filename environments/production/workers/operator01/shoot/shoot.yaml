@@ -1,11 +1,11 @@
 kind: Shoot
 apiVersion: core.gardener.cloud/v1beta1
 metadata:
-  name: operator01
+  name: worker02
   namespace: garden-kms2c
 spec:
   dns:
-    domain: operator01.cmkc.kms.cloud.sap
+    domain: worker02.cmkc.kms.cloud.sap
     providers:
       - primary: true
         type: aws-route53
@@ -87,7 +87,7 @@ spec:
       structuredAuthentication:
         configMapName: infra-issuer-configmap
       serviceAccountConfig:
-        issuer: https://oidc.operator01.cmkc.kms.cloud.sap
+        issuer: https://oidc.worker02.cmkc.kms.cloud.sap
     version: 1.31.6
     enableStaticTokenKubeconfig: false
   cloudProfileName: gcp
