@@ -5280,8 +5280,8 @@ spec:
       - args:
         - --events-addr=http://notification-controller.flux-system.svc.cluster.local./
         - --watch-all-namespaces=true
-        - --zap-log-level=debug
-        - --zap-encoder=json
+        - --log-level=debug
+        - --log-encoding=json
         - --enable-leader-election
         - --storage-path=/data
         - --storage-adv-addr=source-controller.$(RUNTIME_NAMESPACE).svc.cluster.local.
@@ -7185,8 +7185,8 @@ spec:
       - args:
         - --events-addr=http://notification-controller.flux-system.svc.cluster.local./
         - --watch-all-namespaces=true
-        - --zap-log-level=debug
-        - --zap-encoder=json
+        - --log-level=debug
+        - --log-encoding=json
         - --enable-leader-election
         env:
         - name: RUNTIME_NAMESPACE
@@ -10987,8 +10987,8 @@ spec:
       - args:
         - --events-addr=http://notification-controller.flux-system.svc.cluster.local./
         - --watch-all-namespaces=true
-        - --zap-log-level=info
-        - --zap-encoder=json
+        - --log-level=info
+        - --log-encoding=json
         - --enable-leader-election
         env:
         - name: RUNTIME_NAMESPACE
@@ -11005,7 +11005,7 @@ spec:
             resourceFieldRef:
               containerName: manager
               resource: limits.memory
-        image: ghcr.io/fluxcd/helm-controller:v1.3.0
+        image: ghcr.io/fluxcd/helm-controller:v1.6.0
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
@@ -12960,8 +12960,8 @@ spec:
       containers:
       - args:
         - --watch-all-namespaces=true
-        - --zap-log-level=info
-        - --zap-encoder=json
+        - --log-level=info
+        - --log-encoding=json
         - --enable-leader-election
         env:
         - name: RUNTIME_NAMESPACE
