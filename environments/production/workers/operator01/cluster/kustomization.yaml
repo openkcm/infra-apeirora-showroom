@@ -1,9 +1,9 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
-namespace: operator01
+namespace: worker02
 resources:
   - ./apps/
-  - ../../../../../apps/utils/namespace/ # for creating 'operator01' namespace and provision to add labels and annotations.
+  - ../../../../../apps/utils/namespace/ # for creating 'worker02' namespace and provision to add labels and annotations.
 #
 # Following patches are helpful to avoid repetitive configs in Flux Kustomization resources.
 #
@@ -16,7 +16,7 @@ patches:
     patch: |
       - op: add
         path: /spec/targetNamespace
-        value: operator01
+        value: worker02
   # Remove the patch for `targetNamespace` in `namespaces` Kustomization, because it deploys NS only
   - target:
       kind: Kustomization
@@ -77,7 +77,7 @@ patches:
         value:
           secretRef:
             name: kubeconfig
-# Example: For adding `.metadata.labels` and `.metadata.annotations` to 'operator01' namespace in infra cluster.
+# Example: For adding `.metadata.labels` and `.metadata.annotations` to 'worker02' namespace in infra cluster.
 #patches:
 #  - target:
 #      kind: Namespace
