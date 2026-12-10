@@ -8,7 +8,7 @@ spec:
     kind: GitRepository
     name: flux-system
     namespace: flux-system
-  path: ./apps/production/workers/operator01/krypton-operator/
+  path: ./apps/production/workers/worker02/krypton-operator/
   prune: true
   wait: true
   force: true

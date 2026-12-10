@@ -43,4 +43,4 @@ patches:
     patch: |
       - op: add
         path: /spec/targetNamespace
-        value: operator01
+        value: worker02
