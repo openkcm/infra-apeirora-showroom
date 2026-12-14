@@ -19,7 +19,7 @@ spec:
   releaseName: valkey
   values:
     global:
-      storageClass: "default"
+      storageClass: "general-purpose"
       security:
         allowInsecureImages: true
     architecture: "replication"
