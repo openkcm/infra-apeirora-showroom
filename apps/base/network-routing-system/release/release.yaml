@@ -52,6 +52,3 @@ spec:
     - kind: ConfigMap
       name: network-routing-system-base-values
       valuesKey: registry-reference-grant.yaml
-    - kind: ConfigMap
-      name: network-routing-system-base-values
-      valuesKey: envoy-proxy-test-jwt-provider.yaml
