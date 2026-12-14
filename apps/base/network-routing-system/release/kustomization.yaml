@@ -17,4 +17,3 @@ configMapGenerator:
       - ./resources/registry-security-policy.yaml
       - ./resources/registry-reference-grant.yaml
       - ./resources/keycloak-http-route.yaml
-      - ./resources/envoy-proxy-test-jwt-provider.yaml
