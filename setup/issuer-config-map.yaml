@@ -5,7 +5,7 @@ data:
     kind: AuthenticationConfiguration
     jwt:
     - issuer:
-        url: https://discovery.ingress.garden.gardener.cc-one.showroom.apeirora.eu/projects/kms/shoots/6ef89ffa-4aa9-4a93-a974-f11a7348d1e6/issuer
+        url: https://discovery.ingress.garden.ic.showroom.apeirora.eu/projects/openkcm/shoots/a1ce8768-4303-41cd-ab8c-46802b1b3cd4/issuer
         audiences:
         - kubernetes
         - gardener
@@ -27,4 +27,4 @@ data:
 kind: ConfigMap
 metadata:
   name: showroominfra-issuer-configmap
-  namespace: garden-kms
+  namespace: garden-openkcm
