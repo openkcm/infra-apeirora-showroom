@@ -41,6 +41,10 @@ resources:
               requests:
                 cpu: 200m
                 memory: 500Mi
+            volumeMounts:
+            - name: webhook-tls
+              mountPath: /tmp/k8s-webhook-server/serving-certs
+              readOnly: true
             securityContext:
               allowPrivilegeEscalation: false
               capabilities:
@@ -51,3 +55,7 @@ resources:
                 type: RuntimeDefault
           serviceAccountName: rabbitmq-cluster-operator
           terminationGracePeriodSeconds: 10
+          volumes:
+          - name: webhook-tls
+            secret:
+              secretName: rabbitmq-cluster-operator-webhook-tls

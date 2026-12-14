@@ -15,3 +15,4 @@ configMapGenerator:
     - ./ressources/role.yaml
     - ./ressources/rolebinding01.yaml
     - ./ressources/serviceaccount.yaml
+    - ./ressources/webhook-cert.yaml
