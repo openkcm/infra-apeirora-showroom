@@ -6,6 +6,8 @@ spec:
   storageNamespace: envoy-gateway-system
   targetNamespace: envoy-gateway-system
   values:
+    crds:
+      enabled: false
     global:
       images:
         envoyGateway:
