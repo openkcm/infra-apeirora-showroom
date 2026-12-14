@@ -134,9 +134,10 @@ resources:
                           - ingress-gateway
             container:
               image: envoyproxy/envoy:v1.35-latest
-              requests:
-                cpu: 100m
-                memory: 64Mi
+              resources:
+                requests:
+                  cpu: 100m
+                  memory: 64Mi
 #              limits:
 #                cpu: 1000m
 #                memory: Gi
