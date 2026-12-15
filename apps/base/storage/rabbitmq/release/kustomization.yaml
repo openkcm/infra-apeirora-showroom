@@ -2,7 +2,6 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
   - release.yaml
-  - webhook-cert-prereq.yaml
 generatorOptions:
   disableNameSuffixHash: true
 configMapGenerator:
@@ -16,3 +15,4 @@ configMapGenerator:
     - ./ressources/role.yaml
     - ./ressources/rolebinding01.yaml
     - ./ressources/serviceaccount.yaml
+    - ./ressources/webhook-cert.yaml
