@@ -13,7 +13,7 @@ resources:
           port: 1
         - name: https-global
           protocol: HTTPS
-          hostname: ing.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu
+          hostname: ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu
           port: 443
           allowedRoutes:
             namespaces:

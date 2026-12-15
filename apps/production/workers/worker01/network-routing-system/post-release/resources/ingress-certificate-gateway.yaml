@@ -10,7 +10,7 @@ resources:
       listeners:
         - name: https-worker01
           protocol: HTTPS
-          hostname: ing.cert.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu
+          hostname: ing.cert.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu
           port: 443
           allowedRoutes:
             namespaces:

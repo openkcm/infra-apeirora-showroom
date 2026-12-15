@@ -160,7 +160,7 @@ spec:
           address: registry.services.svc.cluster.local:9092
           secretRef:
             type: insecure # Let linkerd take care of mtls
-          # address: ing.cert.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu
+          # address: ing.cert.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu
           # secretRef:
           #   type: mtls
           #   mTLS:
@@ -339,7 +339,7 @@ spec:
           #- app_tid
       landscape:
         name: Production
-        uiBaseUrl: https://ui.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu/#
+        uiBaseUrl: https://ui.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu/#
     extraVolumes:
       - name: db-credentials
         secret:

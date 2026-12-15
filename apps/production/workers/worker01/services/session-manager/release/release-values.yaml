@@ -86,13 +86,13 @@ spec:
                 path: /etc/credentials/valkey/ca.crt
                 format: binary
       sessionManager:
-        callbackURL: https://ing.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu/sm/callback
+        callbackURL: https://ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu/sm/callback
         sessionDuration: 12h
         idleSessionTimeout: 15m
         allowedRedirectBaseURLs:
           # always add the trailing / to avoid open redirect attacks to https://<knownDomain>.<evilDomain>/
-          - https://ui.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu/
-          - https://ing.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu/
+          - https://ui.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu/
+          - https://ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu/
         trust:
           module: trust.module.oidc
           dbModule: database.module.pgxpool
@@ -129,7 +129,7 @@ spec:
           path: "/"
           secure: true
           sameSite: Strict
-          domain: "worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu"
+          domain: "worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu"
         clientAuth:
           clientID: test
           type: client_secret
