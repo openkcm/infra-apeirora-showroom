@@ -97,7 +97,7 @@ spec:
             secretName: ui-tls-secret
             items:
               - key: tls.crt
-                path: tls.cert
+                path: tls.crt
               - key: tls.key
                 path: tls.key
               - key: ca.crt
