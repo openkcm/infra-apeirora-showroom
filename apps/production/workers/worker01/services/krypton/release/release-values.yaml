@@ -6,6 +6,97 @@ metadata:
 spec:
   targetNamespace: services
   storageNamespace: services
+  postRenderers:
+    - kustomize:
+        patches:
+          - target:
+              kind: ConfigMap
+              name: krypton-root-config
+            patch: |
+              - op: remove
+                path: /data/config.yaml
+              - op: add
+                path: /data/config.yaml
+                value: |
+                  connections:
+                  - address:
+                      type: grpc
+                      url: krypton-root:8080
+                    name: root
+                  hierarchy:
+                    key_specs:
+                    - algorithm: AES256
+                      kind: L1
+                      labels_spec:
+                        allow_user_labels: true
+                      role: root
+                    - algorithm: AES256
+                      kind: L2
+                      labels_spec:
+                        allow_user_labels: true
+                      role: tek
+                    - algorithm: AES256
+                      kind: L3
+                      labels_spec:
+                        allow_user_labels: true
+                      role: kek
+                    - algorithm: AES256
+                      kind: L4
+                      labels_spec:
+                        allow_user_labels: true
+                      role: dek
+                    name: demo-hierarchy
+                  key_bindings:
+                    L2:
+                      crypto:
+                        name: kek-crypto
+                        type: aes256gcm
+                      vault:
+                        config:
+                          path: /vault-data/kek.db
+                        name: kek-vault
+                        type: unsafe-sqlite
+                    L3:
+                      crypto:
+                        name: kek-crypto
+                        type: aes256gcm
+                      vault:
+                        config:
+                          path: /vault-data/kek.db
+                        name: kek-vault
+                        type: unsafe-sqlite
+                    L4:
+                      crypto:
+                        name: dek-crypto
+                        type: aes256gcm
+                      vault:
+                        config:
+                          path: /vault-data/dek.db
+                        name: dek-vault
+                        type: unsafe-sqlite
+                  kmip:
+                    bind_addr: 0.0.0.0
+                    port: 5697
+                    tls:
+                      ca_path: /etc/kmip/tls/ca.crt
+                      cert_path: /etc/kmip/tls/tls.crt
+                      key_path: /etc/kmip/tls/tls.key
+                  name: root
+                  role: root
+                  root_key:
+                    allowed_providers:
+                    - awskms
+                    vault:
+                      config:
+                        path: /vault-data/credentials.db
+                      name: credentials-vault
+                      type: unsafe-sqlite
+                  segment:
+                    end_kind: L4
+                    start_kind: L1
+                  selector_labels:
+                    environment: local
+                  topology: {}
   values:
     imagePullSecrets: []
     image:
