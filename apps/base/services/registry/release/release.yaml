@@ -41,7 +41,7 @@ spec:
               type: amqp
               amqp:
                 url: "amqps://kms-rabbitmqcluster.services.svc.cluster.local:5671"
-                target: "/exchanges/cmk/cf-eu10.tenants"
+                target: "/exchange/cmk/cf-eu10.tenants"
                 source: "/queues/cmk.test.tenants.replies"
               auth:
                 type: mtls
