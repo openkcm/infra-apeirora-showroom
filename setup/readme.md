@@ -316,7 +316,7 @@ cluster-secret-store-vault-backend-common:
             name: kms-system-remote-sync
             namespace: flux-system
         server:
-          url: https://api.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu
+          url: https://api.worker01.openkcm.shoots.ic.showroom.apeirora.eu
           caBundle: <BASE64_CA>
 ```
 Notes:

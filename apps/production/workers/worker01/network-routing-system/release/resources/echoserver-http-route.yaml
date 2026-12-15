@@ -6,7 +6,7 @@ resources:
       name: echoserver-http-route
     spec:
       hostnames:
-        - "ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu"
+        - "ing.worker01.openkcm.shoots.ic.showroom.apeirora.eu"
       rules:
         - backendRefs:
             - group: ""

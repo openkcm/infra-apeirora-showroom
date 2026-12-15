@@ -10,6 +10,6 @@ resources:
           name: ingress-gateway
           group: gateway.networking.k8s.io
       name: ias-kms20cmk1
-      issuer: https://ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu/auth/realms/master
+      issuer: https://ing.worker01.openkcm.shoots.ic.showroom.apeirora.eu/auth/realms/master
       remoteJwks:
-        uri: https://ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu/auth/realms/master/protocol/openid-connect/certs
+        uri: https://ing.worker01.openkcm.shoots.ic.showroom.apeirora.eu/auth/realms/master/protocol/openid-connect/certs
