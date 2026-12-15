@@ -81,6 +81,7 @@ resources:
       - create
       - get
       - list
+      - patch
       - update
       - watch
     - apiGroups:
@@ -88,6 +89,7 @@ resources:
       resources:
       - rabbitmqclusters/finalizers
       verbs:
+      - patch
       - update
     - apiGroups:
       - rabbitmq.com
@@ -95,6 +97,7 @@ resources:
       - rabbitmqclusters/status
       verbs:
       - get
+      - patch
       - update
     - apiGroups:
       - rbac.authorization.k8s.io
