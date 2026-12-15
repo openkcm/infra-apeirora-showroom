@@ -46,6 +46,8 @@ resources:
                   value: "true"
                 - name: KC_HTTP_RELATIVE_PATH
                   value: "/auth"
+                - name: KC_HOSTNAME
+                  value: "ing.worker01.openkcm.shoots.ic.showroom.apeirora.eu"
                 # In this explorative setup, no strict hostname is set.
                 # For production environments, set a hostname for a secure setup.
                 - name: KC_HOSTNAME_STRICT
