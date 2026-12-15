@@ -34,7 +34,7 @@ spec:
         enabled: true
         amqp:
           url: "amqps://kms-rabbitmqcluster.services.svc.cluster.local:5671"
-          target: "/exchanges/cmk/cf-eu10.krypton-bridge.replies"
+          target: "/exchange/cmk/cf-eu10.krypton-bridge.replies"
           source: "/queues/krypton-bridge.cf-eu10.requests"
           auth:
             type: mtls
