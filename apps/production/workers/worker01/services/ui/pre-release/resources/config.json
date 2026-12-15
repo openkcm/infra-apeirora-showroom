@@ -7,6 +7,6 @@ resources:
     data:
       config.json: |
         {
-          "apiBaseUrl": "https://ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu"
+          "apiBaseUrl": "https://ing.worker01.openkcm.shoots.ic.showroom.apeirora.eu"
         }
 

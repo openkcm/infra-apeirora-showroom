@@ -9,8 +9,8 @@ resources:
         kubernetes:
           envoyService:
             annotations:
-              dns.gardener.cloud/dnsnames: ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu
-              cert.gardener.cloud/dnsnames: ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu
+              dns.gardener.cloud/dnsnames: ing.worker01.openkcm.shoots.ic.showroom.apeirora.eu
+              cert.gardener.cloud/dnsnames: ing.worker01.openkcm.shoots.ic.showroom.apeirora.eu
               cloud.google.com/load-balancer-type: "External"
           envoyHpa:
             minReplicas: 3
