@@ -95,7 +95,7 @@ spec:
         - name: server-certificates
           secret:
             secretName: ui-tls-secret
-            item:
+            items:
               - key: tls.crt
                 path: tls.cert
               - key: tls.key
