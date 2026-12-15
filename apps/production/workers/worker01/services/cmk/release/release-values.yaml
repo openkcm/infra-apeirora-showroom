@@ -147,8 +147,8 @@ spec:
                 format: binary
         amqp:
           url: "amqps://kms-rabbitmqcluster.services.svc.cluster.local:5671"
-          target: "/exchanges/cmk/mesh.tenants"
-          source: "/queues/cmk.test.tenants.requests"
+          target: "/exchange/cmk/mesh.tenants"
+          source: "/queue/cmk.test.tenants.requests"
       services:
         sessionManager:
           enabled: true
@@ -329,8 +329,8 @@ spec:
           - region: cf-eu10
             amqp:
               url: "amqps://kms-rabbitmqcluster.services.svc.cluster.local:5671"
-              source: "/queues/cmk.krypton-bridge.cf-eu10.replies"
-              target: "/exchanges/cmk/cf-eu10.krypton-bridge.requests"
+              source: "/queue/cmk.krypton-bridge.cf-eu10.replies"
+              target: "/exchange/cmk/cf-eu10.krypton-bridge.requests"
       clientData:
         signingKeysPath: /etc/signing-keys
         authContextFields:
