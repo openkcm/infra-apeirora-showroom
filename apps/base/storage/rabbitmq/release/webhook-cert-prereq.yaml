@@ -1,0 +1,22 @@
+---
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata:
+  name: rabbitmq-selfsigned
+  namespace: storage
+spec:
+  selfSigned: {}
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: rabbitmq-cluster-operator-webhook
+  namespace: storage
+spec:
+  secretName: rabbitmq-cluster-operator-webhook-tls
+  issuerRef:
+    name: rabbitmq-selfsigned
+    kind: Issuer
+  dnsNames:
+    - cluster-operator-webhook-service.storage.svc
+    - cluster-operator-webhook-service.storage.svc.cluster.local

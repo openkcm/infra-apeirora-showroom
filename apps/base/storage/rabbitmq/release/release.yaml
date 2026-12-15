@@ -49,6 +49,3 @@ spec:
     - kind: ConfigMap
       name: rabbitmq-base-values
       valuesKey: serviceaccount.yaml
-    - kind: ConfigMap
-      name: rabbitmq-base-values
-      valuesKey: webhook-cert.yaml
