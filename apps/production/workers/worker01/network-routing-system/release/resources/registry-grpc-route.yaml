@@ -6,4 +6,4 @@ resources:
       name: registry-grpc-route
     spec:
       hostnames:
-        - "ing.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu"
+        - "ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu"

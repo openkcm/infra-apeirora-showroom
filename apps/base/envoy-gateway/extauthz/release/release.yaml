@@ -181,7 +181,7 @@ spec:
         issuerClaimKeys:
           - iss
         providers:
-          - issuer: https://ing.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu/auth/realms/master
+          - issuer: https://ing.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu/auth/realms/master
             disableTokenIntrospection: true
             audiences:
               - test

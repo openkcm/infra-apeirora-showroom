@@ -47,5 +47,5 @@ spec:
         digest: "${UI_IMAGE_DIGEST}"
       service:
         annotations:
-          dns.gardener.cloud/dnsnames: ui.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu
-          cert.gardener.cloud/dnsnames: ui.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu
+          dns.gardener.cloud/dnsnames: ui.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu
+          cert.gardener.cloud/dnsnames: ui.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu

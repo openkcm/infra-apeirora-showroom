@@ -23,7 +23,7 @@ resources:
         allowMethods:
         - '*'
         allowOrigins:
-        - https://ui.worker01.kms.shoot.gardener.cc-one.showroom.apeirora.eu
+        - https://ui.worker01.openkcm.internal.mseed3.ic.showroom.apeirora.eu
         exposeHeaders:
         - '*'
         allowCredentials: true
