@@ -249,6 +249,15 @@ spec:
                           name: rabbitmq-definitions
                     containers:
                       - name: rabbitmq
+                        startupProbe:
+                          exec:
+                            command:
+                              - rabbitmq-diagnostics
+                              - check_running
+                          initialDelaySeconds: 10
+                          periodSeconds: 10
+                          timeoutSeconds: 5
+                          failureThreshold: 30
                         volumeMounts:
                           - name: rabbitmq-definitions
                             mountPath: /etc/rabbitmq/definitions.json
