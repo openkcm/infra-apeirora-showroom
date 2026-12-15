@@ -236,6 +236,9 @@ spec:
             statefulSet:
               spec:
                 template:
+                  metadata:
+                    annotations:
+                      linkerd.io/inject: disabled
                   spec:
                     volumes:
                       - name: rabbitmq-definitions
