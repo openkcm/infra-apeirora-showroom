@@ -61,5 +61,23 @@ resources:
                 service: "krypton.v1.admin.keys.KeyService"
                 method: "SuspendKey"
             - method:
+                service: "krypton.v1.admin.keys.KeyService"
+                method: "RotateKey"
+            - method:
+                service: "krypton.v1.admin.keys.KeyService"
+                method: "DestroyKey"
+            - method:
+                service: "krypton.v1.admin.keyversions.KeyVersionService"
+                method: "ListKeyVersions"
+            - method:
                 service: "krypton.v1.admin.rootkey.Service"
                 method: "CreateProvider"
+            - method:
+                service: "krypton.v1.admin.rootkey.Service"
+                method: "RotateAuth"
+            - method:
+                service: "krypton.v1.admin.rootkey.Service"
+                method: "RemoveProvider"
+            - method:
+                service: "krypton.v1.admin.actions.ActionService"
+                method: "GetAction"
